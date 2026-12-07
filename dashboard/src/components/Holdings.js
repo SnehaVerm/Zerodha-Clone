@@ -9,7 +9,7 @@ const Holdings = () => {
 
  useEffect(() => {
   axios
-    .get("http://localhost:3002/allHoldings")
+    .get("https://zerodha-clone-21zn.onrender.com/allHoldings")
     .then((res) => {
       console.log("Holdings Data:", res.data);
       setAllHoldings(res.data);
