@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Secret credentials
+.env
+.env.*
+!.env.example
+
+# Production
+build/
+dist/
+
+# Testing
+coverage/
+
+# Logs
+*.log
+
+# System files
+.vscode/
+.DS_Store
+Thumbs.db
