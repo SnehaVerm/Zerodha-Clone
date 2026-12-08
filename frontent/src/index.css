@@ -1,6 +1,6 @@
-/* ==============================
+/* * ==============================
    Global Styling
-================================ */
+================================ */ 
 
 :root {
   --primary-color: #387ed1;
@@ -779,5 +779,615 @@ footer hr {
   .custom-navbar .nav-signup-btn {
     margin: 12px 0 0;
     width: 100%;
+  }
+}
+/* ==============================
+   Zerodha Universe
+================================ */
+
+.universe-section {
+  max-width: 1100px;
+  padding: 50px 20px;
+}
+
+.universe-section h1 {
+  font-size: 32px;
+  font-weight: 500;
+  color: #424242;
+}
+
+.universe-section .row > p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.universe-section .col-lg-4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Partner Logos */
+
+.universe-section .universe-logo {
+  display: block;
+  width: 200px;
+  height: 70px;
+  max-width: 100%;
+  object-fit: contain;
+  margin: 0 auto 20px;
+  transition: opacity 0.3s ease;
+}
+
+.universe-section .universe-logo:hover {
+  opacity: 0.75;
+}
+
+/* Individual Logo Adjustments */
+
+.universe-section img[alt="Sensibull"] {
+  width: 230px;
+}
+
+.universe-section img[alt="Smallcase"] {
+  width: 220px;
+}
+
+.universe-section img[alt="Tijori"] {
+  width: 180px;
+}
+
+.universe-section img[alt="Ditto"] {
+  width: 150px;
+}
+
+/* Description */
+
+.universe-section .universe-text {
+  max-width: 270px;
+  margin: 0 auto;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #666;
+  text-align: center;
+}
+
+/* Signup Button */
+
+.universe-section .btn-primary {
+  background: #387ed1;
+  border: none;
+  border-radius: 4px;
+  box-shadow: none;
+  font-weight: 500;
+}
+
+.universe-section .btn-primary:hover {
+  background: #222;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Responsive Design */
+
+@media (max-width: 991px) {
+  .universe-section {
+    padding: 30px 15px;
+  }
+
+  .universe-section .universe-logo {
+    max-width: 190px;
+    height: 65px;
+  }
+}
+
+@media (max-width: 576px) {
+  .universe-section h1 {
+    font-size: 26px;
+  }
+
+  .universe-section .universe-logo {
+    max-width: 170px;
+    height: 60px;
+  }
+
+  .universe-section .universe-text {
+    font-size: 13px;
+  }
+}
+/* Signup Page */
+
+.signup-section {
+  max-width: 1100px;
+  padding: 80px 20px;
+}
+
+.signup-heading {
+  margin-bottom: 70px;
+}
+
+.signup-heading h1 {
+  font-size: 32px;
+  font-weight: 500;
+  color: #424242;
+}
+
+.signup-heading p {
+  font-size: 18px;
+  color: #666;
+  margin-top: 15px;
+}
+
+.signup-image {
+  width: 100%;
+  max-width: 500px;
+  object-fit: contain;
+}
+
+.signup-form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+.signup-form h2 {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.signup-form p {
+  color: #777;
+  font-size: 15px;
+}
+
+.signup-submit {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 5px;
+  font-size: 17px;
+}
+
+.signup-form .signup-note {
+  font-size: 12px;
+  color: #888;
+  margin-top: 22px;
+}
+
+@media (max-width: 768px) {
+  .signup-section {
+    padding: 40px 15px;
+  }
+
+  .signup-heading {
+    margin-bottom: 30px;
+  }
+
+  .signup-heading h1 {
+    font-size: 26px;
+  }
+
+  .signup-form {
+    text-align: center;
+  }
+}
+/* =====================================
+   ZERODHA RESPONSIVE NAVBAR
+===================================== */
+
+.custom-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  background: #ffffff !important;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  overflow: visible;
+}
+
+.custom-navbar .responsive-nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 12px;
+}
+
+.desktop-navigation {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 5px;
+}
+
+/* Hamburger */
+
+.mega-menu-toggle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+
+  background: transparent;
+  border: none;
+  padding: 5px;
+
+  cursor: pointer;
+}
+
+.mega-menu-toggle span {
+  display: block;
+  width: 19px;
+  height: 2px;
+  background: #424242;
+  border-radius: 1px;
+}
+
+.mega-menu-toggle:hover span {
+  background: #387ed1;
+}
+
+.mobile-close-btn {
+  display: none;
+}
+
+/* =====================================
+   DESKTOP DROPDOWN
+===================================== */
+
+.mega-menu {
+  position: absolute;
+  top: calc(100% + 18px);
+  right: 10px;
+
+  width: 680px;
+  max-width: calc(100vw - 30px);
+
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 3px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+  z-index: 3000;
+
+  overflow: hidden;
+}
+
+/* Desktop Products */
+
+.mega-products {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  padding: 28px 20px;
+}
+
+.mega-product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 10px 5px;
+
+  text-align: center;
+  text-decoration: none;
+  color: #424242;
+}
+
+.mega-product img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  margin: 0 auto 13px;
+}
+
+.mega-product h6 {
+  color: #424242;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 5px;
+  letter-spacing: 0;
+}
+
+.mega-product p {
+  color: #888888;
+  font-size: 12px;
+  margin: 0;
+}
+
+.mega-product:hover h6 {
+  color: #387ed1;
+}
+
+/* Bottom Section */
+
+.mega-bottom {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+
+  padding: 25px 30px;
+
+  background: #fafafa;
+  border-top: 1px solid #eeeeee;
+}
+
+.mega-column h6 {
+  color: #424242;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 16px;
+  letter-spacing: 0;
+}
+
+.mega-column > a {
+  display: block;
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 7px;
+  text-decoration: none;
+}
+
+.mega-column > a:hover {
+  color: #387ed1;
+}
+
+/* Education */
+
+.education-links {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.education-links a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-size: 12px;
+  color: #666666;
+  text-align: center;
+  text-decoration: none;
+}
+
+.education-links img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.education-links a:hover {
+  color: #387ed1;
+}
+
+/* Hide Mobile Content */
+
+.mobile-navigation,
+.mega-product.mobile-education {
+  display: none;
+}
+
+/* =====================================
+   MOBILE AND TABLET
+===================================== */
+
+@media (max-width: 991.98px) {
+
+  .custom-navbar {
+    padding: 15px 0;
+    background: #ffffff !important;
+  }
+
+  .custom-navbar .responsive-nav {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+
+  .custom-navbar .nav-logo {
+    width: 135px;
+  }
+
+  /* Hide Desktop Links */
+
+  .desktop-navigation {
+    display: none;
+  }
+
+  /* Full Width Popup */
+
+  .mega-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    max-width: 100%;
+
+    max-height: 100vh;
+    max-height: 100dvh;
+    overflow-y: auto;
+
+    margin: 0;
+    border: none;
+    border-radius: 0;
+
+    background: #ffffff;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Close Button */
+
+  .mobile-close-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    width: 36px;
+    height: 36px;
+
+    border: none;
+    background: transparent;
+
+    color: #424242;
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 1;
+
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  /* First Section - Navigation */
+
+  .mobile-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px 25px;
+    padding: 28px 45px 28px 28px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .mobile-navigation a {
+    color: #424242;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .mobile-navigation a:hover {
+    color: #387ed1;
+  }
+
+  /* Second Section - Products */
+
+  .mega-products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px 25px;
+    padding: 28px;
+
+    background: #ffffff;
+  }
+
+  .mega-product,
+  .mega-product.mobile-education {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 12px;
+    padding: 0;
+    text-align: left;
+  }
+
+  .mega-product img {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    object-fit: contain;
+    margin: 0;
+  }
+
+  .mega-product h6 {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0;
+  }
+
+  /* Hide Product Descriptions */
+
+  .mega-product p {
+    display: none;
+  }
+
+  /* Third Section - Utilities and Updates */
+
+  .mega-bottom {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+    padding: 25px 28px;
+
+    border-top: 1px solid #eeeeee;
+    background: #fafafa;
+  }
+
+  .mega-column h6 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+  }
+
+  .mega-column > a {
+    font-size: 14px;
+    margin-bottom: 7px;
+    line-height: 1.6;
+  }
+
+  /* Hide Desktop Education */
+
+  .desktop-education {
+    display: none;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 480px) {
+
+  .mobile-navigation {
+    padding: 25px 42px 25px 20px;
+    gap: 18px;
+  }
+
+  .mega-products,
+  .mega-bottom {
+    padding: 24px 20px;
+    gap: 18px 12px;
+  }
+
+  .mega-product {
+    gap: 9px;
+  }
+
+  .mega-product img {
+    width: 21px;
+    height: 21px;
+  }
+
+  .mobile-navigation a,
+  .mega-product h6 {
+    font-size: 14px;
+  }
+
+  .mega-column > a {
+    font-size: 13px;
   }
 }
