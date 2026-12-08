@@ -24,6 +24,14 @@ const Menu = () => {
       <div className="menus">
         <ul>
           <li>
+  <a
+    href="https://zerodha-frontend-l26u.onrender.com"
+    style={{ textDecoration: "none" }}
+  >
+    <p className="menu">Home</p>
+  </a>
+</li>
+          <li>
             <Link
               style={{ textDecoration: "none" }}
               to="/"

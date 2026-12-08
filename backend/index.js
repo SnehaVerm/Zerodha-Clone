@@ -201,16 +201,60 @@ app.get("/allPositions", async (req, res) => {
 });
 
 app.post("/newOrder", async (req, res) => {
-  let newOrder = new OrdersModel({
-    name: req.body.name,
-    qty: req.body.qty,
-    price: req.body.price,
-    mode: req.body.mode,
-  });
+  try {
+    const name = String(req.body.name || "").trim();
+    const qty = Number(req.body.qty);
+    const price = Number(req.body.price);
 
-  newOrder.save();
+    if (
+      !name ||
+      !Number.isSafeInteger(qty) ||
+      qty <= 0 ||
+      !Number.isFinite(price) ||
+      price <= 0
+    ) {
+      return res.status(400).json({
+        message: "Enter valid quantity and price"
+      });
+    }
 
-  res.send("Order saved!");
+    if (req.body.mode !== "BUY") {
+      return res.status(400).json({
+        message: "Only BUY orders are supported"
+      });
+    }
+
+    const newOrder = new OrdersModel({
+      name,
+      qty,
+      price,
+      mode: "BUY"
+    });
+
+    await newOrder.save();
+
+    res.status(201).json({
+      message: "Order saved successfully",
+      order: newOrder
+    });
+
+  } catch (err) {
+    res.status(500).json({
+      message: "Order failed"
+    });
+  }
+});
+app.get("/allOrders", async (req, res) => {
+  try {
+    const allOrders = await OrdersModel.find({})
+      .sort({ _id: -1 });
+
+    res.json(allOrders);
+  } catch (err) {
+    res.status(500).json({
+      message: "Unable to fetch orders"
+    });
+  }
 });
 
 mongoose.connect(uri)
