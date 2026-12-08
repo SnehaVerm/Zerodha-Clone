@@ -13,10 +13,11 @@ import SupportPage from "./landing_page/support/SupportPage";
 import NotFound from "./landing_page/NotFound";
 import Navbar from "./landing_page/Navbar";
 import Footer from "./landing_page/Footer";
-
+import ScrollToTop from "./landing_page/ScrollToTop";
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <BrowserRouter>
+  <ScrollToTop />
     <Navbar />
     <Routes>
       <Route path="/" element={<HomePage />} />

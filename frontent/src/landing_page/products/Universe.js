@@ -76,7 +76,7 @@ function Universe() {
 
         <div className="col-12 col-md-6 col-lg-4 p-4 mt-4">
           <img
-            src="/media/dettio-logo.png"
+            src="media/ditto-logo.png"
             alt="Ditto"
             className="universe-logo"
           />
